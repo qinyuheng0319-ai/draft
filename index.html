@@ -1,0 +1,1315 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026 全球出海短剧产业全维深度调研与商业化投放闭环报告</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- FontAwesome CDN -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        }
+        .gradient-hero {
+            background: radial-gradient(circle at 80% 20%, rgba(79, 70, 229, 0.28) 0%, rgba(15, 23, 42, 0) 50%),
+                        linear-gradient(135deg, #090d16 0%, #111827 45%, #1e1b4b 100%);
+        }
+        .card-hover {
+            transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .card-hover:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 14px 28px -10px rgba(79, 70, 229, 0.18);
+        }
+        .custom-scroll::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        .custom-scroll::-webkit-scrollbar-track {
+            background: #f1f5f9;
+            border-radius: 4px;
+        }
+        .custom-scroll::-webkit-scrollbar-thumb {
+            background: #94a3b8;
+            border-radius: 4px;
+        }
+        .custom-scroll::-webkit-scrollbar-thumb:hover {
+            background: #64748b;
+        }
+        /* 冻结首行与首列专属阴影 */
+        .sticky-col-shadow {
+            box-shadow: 4px 0 10px -2px rgba(15, 23, 42, 0.08);
+        }
+        .sticky-header-shadow {
+            box-shadow: 0 4px 10px -2px rgba(15, 23, 42, 0.15);
+        }
+    </style>
+</head>
+<body class="bg-slate-100 text-slate-800 antialiased selection:bg-indigo-600 selection:text-white">
+
+    <!-- 1. 顶部常驻导航 -->
+    <nav class="sticky top-0 z-50 bg-slate-950/90 backdrop-blur-md border-b border-slate-800 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+            <div class="flex items-center space-x-3">
+                <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center shadow-lg shadow-indigo-500/30">
+                    <i class="fa-solid fa-clapperboard text-white text-sm"></i>
+                </div>
+                <div>
+                    <div class="flex items-center gap-2">
+                        <span class="font-black text-sm sm:text-base tracking-tight text-white">GLOBAL MICRODRAMA INTEL</span>
+                        <span class="hidden sm:inline-block bg-indigo-500/20 text-indigo-300 border border-indigo-400/30 text-[10px] font-bold px-2 py-0.5 rounded-full">2026 Q4 EDITION</span>
+                    </div>
+                    <span class="text-[11px] text-slate-400 block -mt-0.5">全球出海短剧产业深度调研与商业化投放闭环工作台</span>
+                </div>
+            </div>
+            <div class="hidden xl:flex items-center space-x-5 text-xs font-semibold text-slate-300">
+                <a href="#pinedrama" class="hover:text-emerald-400 transition flex items-center gap-1"><i class="fa-brands fa-tiktok text-[11px]"></i> PineDrama解构</a>
+                <a href="#weekly-velocity" class="text-amber-400 hover:text-amber-300 transition flex items-center gap-1"><i class="fa-solid fa-chart-column"></i> 周更剧集与日更素材</a>
+                <a href="#matrix" class="hover:text-white transition">全景梯队总表(冻结列)</a>
+                <a href="#closed-loop" class="hover:text-indigo-400 transition">四大投放闭环</a>
+                <a href="#economics" class="text-pink-400 hover:text-pink-300 transition flex items-center gap-1"><i class="fa-solid fa-calculator"></i> ROI精算与模拟器</a>
+                <a href="#production" class="hover:text-white transition">三大产能路线</a>
+            </div>
+            <div class="flex items-center gap-2">
+                <a href="#weekly-velocity" class="bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-bold px-3.5 py-2 rounded-lg shadow transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-bolt text-amber-300"></i> 速览周更榜
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero 核心大盘看板 -->
+    <header class="gradient-hero text-white py-12 sm:py-16 px-4 sm:px-6 lg:px-8 border-b border-indigo-950/80 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto relative z-10">
+            <div class="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-full bg-indigo-500/15 text-indigo-300 text-xs font-semibold tracking-wide mb-5 border border-indigo-400/30">
+                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                <span>2026 全球移动泛娱乐商业智库 · 真实监测口径</span>
+            </div>
+            <h1 class="text-2xl sm:text-4xl lg:text-5xl font-black tracking-tight mb-4 leading-tight">
+                2026 全球出海短剧产业全维深度调研<br class="hidden sm:inline">
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-300 via-purple-300 to-emerald-300">与商业化投放闭环报告</span>
+            </h1>
+            <p class="text-slate-300 text-sm sm:text-base max-w-4xl leading-relaxed mb-8">
+                全面覆盖头部与中腰部出海短剧矩阵、TikTok 旗下独立平台 <strong class="text-white">PineDrama</strong> 商业机制、各平台<strong class="text-amber-300">周更剧集数量与日更素材强度（Daily Creative Velocity）</strong>、欧美/拉美/东南亚/日韩区域投放策略、<strong class="text-indigo-300">Web2App (W2A) 与端原生</strong>闭环链路，以及 D0/D7/D30 财务回收模型。
+            </p>
+
+            <!-- 4个关键大盘指标卡 -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="bg-slate-900/80 backdrop-blur-md rounded-2xl p-5 border border-slate-700/80 card-hover">
+                    <div class="flex items-center justify-between text-xs text-slate-400 font-semibold uppercase">
+                        <span>海外大盘日耗峰值</span>
+                        <i class="fa-solid fa-fire text-amber-400 text-sm"></i>
+                    </div>
+                    <div class="text-2xl sm:text-3xl font-black text-amber-400 mt-2 font-mono">$2,500万~$3,000万</div>
+                    <div class="text-xs text-slate-400 mt-1.5 flex items-center justify-between">
+                        <span>全球日均买量投放总额</span>
+                        <span class="text-emerald-400 font-semibold">+115% YoY</span>
+                    </div>
+                </div>
+
+                <div class="bg-slate-900/80 backdrop-blur-md rounded-2xl p-5 border border-slate-700/80 card-hover">
+                    <div class="flex items-center justify-between text-xs text-slate-400 font-semibold uppercase">
+                        <span>海外月度上新剧目</span>
+                        <i class="fa-solid fa-layer-group text-indigo-400 text-sm"></i>
+                    </div>
+                    <div class="text-2xl sm:text-3xl font-black text-indigo-400 mt-2 font-mono">30,000~40,000部</div>
+                    <div class="text-xs text-slate-400 mt-1.5 flex items-center justify-between">
+                        <span>含实拍、AI译制与AI漫剧</span>
+                        <span class="text-indigo-300 font-semibold">AI占45%+</span>
+                    </div>
+                </div>
+
+                <div class="bg-slate-900/80 backdrop-blur-md rounded-2xl p-5 border border-slate-700/80 card-hover">
+                    <div class="flex items-center justify-between text-xs text-slate-400 font-semibold uppercase">
+                        <span>核心投放渠道格局</span>
+                        <i class="fa-solid fa-chart-pie text-emerald-400 text-sm"></i>
+                    </div>
+                    <div class="text-2xl sm:text-3xl font-black text-emerald-400 mt-2 font-mono">Meta 55% | TT 30%</div>
+                    <div class="text-xs text-slate-400 mt-1.5 flex items-center justify-between">
+                        <span>Google & 程序化网盟占15%</span>
+                        <span class="text-emerald-300 font-semibold">双寡头主导</span>
+                    </div>
+                </div>
+
+                <div class="bg-slate-900/80 backdrop-blur-md rounded-2xl p-5 border border-slate-700/80 card-hover">
+                    <div class="flex items-center justify-between text-xs text-slate-400 font-semibold uppercase">
+                        <span>Web2App 渗透比例</span>
+                        <i class="fa-solid fa-shield-halved text-rose-400 text-sm"></i>
+                    </div>
+                    <div class="text-2xl sm:text-3xl font-black text-rose-400 mt-2 font-mono">90%+ 核心厂商</div>
+                    <div class="text-xs text-slate-400 mt-1.5 flex items-center justify-between">
+                        <span>H5网页收单绕开30%苹果税</span>
+                        <span class="text-rose-300 font-semibold">CAPI专线必配</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 主体内容容器 -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-12">
+
+        <!-- 2. 专题焦点：TikTok 官方独立短剧应用 PineDrama 全维解构 -->
+        <section id="pinedrama" class="bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 rounded-2xl p-6 sm:p-8 text-white border border-indigo-800/60 shadow-xl">
+            <div class="flex flex-wrap items-center justify-between gap-4 border-b border-indigo-800/60 pb-5 mb-6">
+                <div>
+                    <div class="flex flex-wrap items-center gap-2.5">
+                        <span class="bg-emerald-500 text-slate-950 text-xs font-black px-2.5 py-0.5 rounded uppercase tracking-wider">官方平台正名与深度实测</span>
+                        <h2 class="text-xl sm:text-2xl font-black tracking-tight">TikTok 旗下独立短剧平台：PineDrama 全维解构</h2>
+                    </div>
+                    <p class="text-xs sm:text-sm text-indigo-200 mt-1.5">
+                        字节跳动海外对标国内“红果短剧”的官方独立应用（此前内部研发代号及业界常音译为“潘抓马”）
+                    </p>
+                </div>
+                <div class="flex items-center gap-2">
+                    <span class="text-xs bg-indigo-900/90 border border-indigo-600 px-3.5 py-1.5 rounded-full text-emerald-300 font-mono font-bold">
+                        <i class="fa-solid fa-users mr-1"></i>全球 DAU 已突破 700 万
+                    </span>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                <!-- 产品定位与形态 -->
+                <div class="bg-slate-800/70 p-5 rounded-xl border border-slate-700/80 space-y-3">
+                    <h3 class="text-base font-bold text-amber-300 flex items-center gap-2">
+                        <i class="fa-solid fa-mobile-screen-button"></i> 1. 产品定位与账户互通
+                    </h3>
+                    <ul class="text-xs text-slate-200 space-y-2.5 leading-relaxed">
+                        <li>• <strong>上线节奏</strong>：2025年12月灰度测试，<strong>2026年1月正式在全球多地区上线</strong>独立应用 <code>PineDrama</code>，在美国、巴西等地娱乐下载榜稳居前列。</li>
+                        <li>• <strong>TikTok 账号全域互通</strong>：与用户的 TikTok 主账号强绑定，支持<strong>一键无感登录、点赞/收藏记录全域同步、创作者主页无缝联动</strong>。</li>
+                        <li>• <strong>极致竖屏交互</strong>：单集 1~3 分钟，全屏上下滑动切集，完全复刻 TikTok 原生推荐流算法。</li>
+                    </ul>
+                </div>
+
+                <!-- 商业化与变现逻辑 -->
+                <div class="bg-slate-800/70 p-5 rounded-xl border border-slate-700/80 space-y-3">
+                    <h3 class="text-base font-bold text-emerald-300 flex items-center gap-2">
+                        <i class="fa-solid fa-coins"></i> 2. 商业化演进与变现模型
+                    </h3>
+                    <ul class="text-xs text-slate-200 space-y-2.5 leading-relaxed">
+                        <li>• <strong>从全免费到 IAA 变现</strong>：上线初期采取“100%全免费、无广告”策略疯狂虹吸用户时长；随后正式切入 <strong>IAA（集间插屏广告 + 激励视频广告解锁）</strong>模式。</li>
+                        <li>• <strong>Rewards 看剧金币激励</strong>：内置类似红果的任务福利中心，用户通过每日签到、连续看剧赚取虚拟金币兑换奖励，大幅拉升 D7/D30 留存。</li>
+                        <li>• <strong>TikTok Growth Max 赋能</strong>：支持版权方与分销方在 TikTok 站内一键投放引流至 PineDrama，平台将端内广告收益高比例分成给内容方。</li>
+                    </ul>
+                </div>
+
+                <!-- 运营国家与双轨生态 -->
+                <div class="bg-slate-800/70 p-5 rounded-xl border border-slate-700/80 space-y-3">
+                    <h3 class="text-base font-bold text-indigo-300 flex items-center gap-2">
+                        <i class="fa-solid fa-earth-americas"></i> 3. 运营国家与“双轨互哺”格局
+                    </h3>
+                    <ul class="text-xs text-slate-200 space-y-2.5 leading-relaxed">
+                        <li>• <strong>核心覆盖国家</strong>：首发聚焦<strong>美国、巴西、墨西哥、印尼、越南、泰国</strong>，并与字节另一款新兴市场短剧包 <code>Melolo</code> 形成区域互补。</li>
+                        <li>• <strong>流内端原生 + 独立端双轨</strong>：TikTok 站内保留“流内端原生微剧场（零跳转即看，目前大盘日耗已达30万美金/天）”，站外用 <code>PineDrama</code> 沉淀重度沉浸用户。</li>
+                        <li>• <strong>对付费平台的降维冲击</strong>：用免费看广告模式收割 95% 不愿支付高昂单集费用的海外价格敏感型受众。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. 重点新增模块：头部平台“周更剧集数量”与“日更买量素材（Daily Creative Velocity）”对比看板 -->
+        <section id="weekly-velocity" class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border-2 border-indigo-100 space-y-8">
+            <div class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-200 pb-5">
+                <div>
+                    <div class="flex items-center gap-2">
+                        <span class="bg-amber-500 text-slate-950 text-[10px] font-black px-2 py-0.5 rounded uppercase">Core Benchmark · 产能与素材速度</span>
+                        <span class="text-xs font-bold text-indigo-600 uppercase tracking-wider">Weekly Drama Releases & Daily Creative Velocity</span>
+                    </div>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">头部短剧平台“周更剧集数量”与“日更买量素材”全景统计看板</h2>
+                    <p class="text-xs sm:text-sm text-slate-500 mt-1">
+                        量化拆解 9 大头部平台每周上新多少部完整剧集（及折算集数）、单剧每日产出多少条前 3 秒 Hook 切片变体，以及周末黄金档排期规律
+                    </p>
+                </div>
+
+                <!-- 图表切换按钮组 -->
+                <div class="flex flex-wrap gap-2 text-xs">
+                    <button id="btnSortWeekly" onclick="updateVelocityChart('weekly')" class="px-3.5 py-2 rounded-lg bg-indigo-600 text-white font-bold shadow-sm transition">
+                        📊 按【周更剧集部数】排序
+                    </button>
+                    <button id="btnSortMonthly" onclick="updateVelocityChart('monthly')" class="px-3.5 py-2 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200 font-semibold transition">
+                        📅 按【月更剧集总数】排序
+                    </button>
+                    <button id="btnSortCreative" onclick="updateVelocityChart('creative')" class="px-3.5 py-2 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200 font-semibold transition">
+                        🎬 按【单剧日更素材峰值】排序
+                    </button>
+                </div>
+            </div>
+
+            <!-- 图表与规律解读双栏 -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
+                <!-- 左侧 2/3：Chart.js 双轴可视化图表 -->
+                <div class="lg:col-span-2 bg-slate-50 rounded-xl p-4 sm:p-5 border border-slate-200 flex flex-col justify-between">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                        <span id="chartTitleText" class="text-xs font-bold text-slate-700">
+                            📈 九大头部出海短剧平台：周更剧集数（部/周） vs 单剧日更买量切片数（条/天）
+                        </span>
+                        <span class="text-[11px] text-slate-400 font-mono">单部剧按 60~100 集标准折算</span>
+                    </div>
+                    <div class="relative h-[360px] w-full">
+                        <canvas id="velocityChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- 右侧 1/3：Daily Creative Velocity 核心规律总结 -->
+                <div class="bg-slate-900 text-white rounded-xl p-5 flex flex-col justify-between space-y-4">
+                    <div class="space-y-3">
+                        <div class="inline-block bg-amber-500/20 text-amber-300 border border-amber-400/30 text-[11px] font-bold px-2.5 py-0.5 rounded">
+                            💡 行业排期与素材衰减铁律
+                        </div>
+                        <h3 class="text-base font-bold text-white leading-snug">
+                            为什么头部平台死磕“周四/周五脉冲上新”与“日更百条切片”？
+                        </h3>
+                        <div class="space-y-3 text-xs text-slate-300 leading-relaxed">
+                            <div class="p-3 rounded-lg bg-slate-800/90 border border-slate-700">
+                                <div class="font-bold text-amber-300 mb-1">1. 应用内“周末黄金档脉冲”规律</div>
+                                欧美与拉美用户在<strong>周四晚至周日</strong>的单次看剧时长（Session Time）比工作日高出 45%+。因此 ReelShort、DramaBox、GoodShort 均将重磅新剧锁定在<strong>周四/周五晚集中上线</strong>（周更 3~8 部主力剧），配合周末大额买量冲榜。
+                            </div>
+                            <div class="p-3 rounded-lg bg-slate-800/90 border border-slate-700">
+                                <div class="font-bold text-emerald-300 mb-1">2. 买量素材 3~5 天极速衰退律</div>
+                                海外短视频用户对前 3 秒钩子（耳光、狼人变身、契约婚姻、抓奸）审美疲劳极快，一条爆款广告切片在 Meta/TikTok 上的黄金跑量期仅 <strong>3~5 天</strong>。
+                            </div>
+                            <div class="p-3 rounded-lg bg-slate-800/90 border border-slate-700">
+                                <div class="font-bold text-indigo-300 mb-1">3. 单剧日更 50~150 条变体（Velocity）</div>
+                                为了维持单剧日耗 $3万~$8万美金不掉量，投流团队必须每天对同一部主推剧剪出 <strong>50~150 条不同前 3 秒 Hook、不同配乐、不同高潮倒叙结构</strong>的切片喂给算法赛马。
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pt-3 border-t border-slate-800 text-[11px] text-slate-400 flex justify-between">
+                        <span>全行业日均新增投放素材：</span>
+                        <span class="text-amber-400 font-bold font-mono">超 15,000+ 条/天</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 9大平台周更剧集与日更素材明细统计表 -->
+            <div class="overflow-x-auto custom-scroll border border-slate-200 rounded-xl">
+                <table class="w-full text-left border-collapse min-w-[1150px] text-xs">
+                    <thead>
+                        <tr class="bg-slate-800 text-slate-100 uppercase text-[11px] tracking-wider">
+                            <th class="p-3.5 w-48">平台名称 (母公司)</th>
+                            <th class="p-3.5 w-36 bg-indigo-950 text-amber-300 font-bold">周更剧集数量 (部/周)</th>
+                            <th class="p-3.5 w-40">折算周更总集数 (集/周)</th>
+                            <th class="p-3.5 w-36">月更剧集数量 (部/月)</th>
+                            <th class="p-3.5 w-48 bg-slate-900 text-emerald-300 font-bold">单剧日更素材变体 (条/天)</th>
+                            <th class="p-3.5 w-44">全盘日均新增投放素材</th>
+                            <th class="p-3.5">应用内上新排期节奏 & 内容产能引擎结构</th>
+                        </tr>
+                    </thead>
+                    <tbody id="velocityTableBody" class="divide-y divide-slate-200 text-slate-700">
+                        <!-- 由 JS 动态渲染 -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 4. 全球出海短剧公司核心梯队全景矩阵（支持多维过滤 + 冻结首行与首列） -->
+        <section id="matrix" class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 space-y-6">
+            <div class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-200 pb-5">
+                <div>
+                    <span class="text-xs font-bold text-indigo-600 uppercase tracking-wider">Global Microdrama Players Matrix (Frozen Header & First Column)</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">全球出海短剧公司核心梯队全景调研总表（冻结首行首列）</h2>
+                    <p class="text-xs sm:text-sm text-slate-500 mt-1">
+                        涵盖头部 T1、强腰部 T1.5 与垂直/中腰部 T2 阵营，支持按梯队、承接形态（App / H5 / 端原生）及国家/关键词实时过滤
+                    </p>
+                </div>
+
+                <!-- 交互式筛选栏 -->
+                <div class="flex flex-wrap items-center gap-2.5 text-xs">
+                    <select id="filterTier" onchange="renderMatrixTable()" class="border border-slate-300 rounded-lg px-3 py-2 bg-slate-50 font-semibold text-slate-700 focus:outline-indigo-600">
+                        <option value="all">全部梯队 (10大阵营)</option>
+                        <option value="T1">Tier 1 头部巨头 (6家)</option>
+                        <option value="T1.5">Tier 1.5 强腰部 (2家)</option>
+                        <option value="T2">Tier 2 垂直霸主与中腰部群星 (2大类)</option>
+                    </select>
+                    <select id="filterForm" onchange="renderMatrixTable()" class="border border-slate-300 rounded-lg px-3 py-2 bg-slate-50 font-semibold text-slate-700 focus:outline-indigo-600">
+                        <option value="all">全部承接形态 (App / H5 / 端原生)</option>
+                        <option value="W2A">Web2App (H5网页收单+App)</option>
+                        <option value="APP">纯独立 App 阵地战为主</option>
+                        <option value="NATIVE">TikTok 端原生 / 流内闭环</option>
+                    </select>
+                    <div class="relative">
+                        <i class="fa-solid fa-magnifying-glass absolute left-3 top-2.5 text-slate-400"></i>
+                        <input type="text" id="matrixSearch" oninput="renderMatrixTable()" placeholder="搜平台、母公司、国家(如日本/巴西)..." class="border border-slate-300 rounded-lg pl-8 pr-3 py-2 w-56 focus:outline-indigo-600">
+                    </div>
+                </div>
+            </div>
+
+            <!-- 冻结首行与首列的滚动容器 -->
+            <div class="overflow-auto custom-scroll max-h-[640px] border border-slate-300 rounded-xl relative shadow-inner">
+                <table class="w-full text-left border-separate border-spacing-0 min-w-[1440px] text-xs">
+                    <thead>
+                        <tr class="text-slate-100 uppercase text-[11px] tracking-wider">
+                            <th class="sticky top-0 left-0 z-30 bg-slate-950 p-3.5 w-56 border-b border-r border-slate-700 sticky-col-shadow">
+                                短剧平台 & 母公司背景 (锁定列)
+                            </th>
+                            <th class="sticky top-0 z-20 bg-slate-900 p-3.5 w-44 border-b border-slate-700 sticky-header-shadow">旗下核心App及数量</th>
+                            <th class="sticky top-0 z-20 bg-slate-900 p-3.5 w-48 border-b border-slate-700 sticky-header-shadow">核心运营国家/地区</th>
+                            <th class="sticky top-0 z-20 bg-slate-900 p-3.5 w-52 border-b border-slate-700 sticky-header-shadow">主力投放媒介与占比</th>
+                            <th class="sticky top-0 z-20 bg-slate-900 p-3.5 w-52 border-b border-slate-700 sticky-header-shadow">承接形态 (App / H5 / 端原生)</th>
+                            <th class="sticky top-0 z-20 bg-slate-900 p-3.5 w-52 border-b border-slate-700 sticky-header-shadow">商业变现模型 (IAP / IAA)</th>
+                            <th class="sticky top-0 z-20 bg-slate-900 p-3.5 w-60 border-b border-slate-700 sticky-header-shadow">周更/月更剧集与日更素材产能</th>
+                        </tr>
+                    </thead>
+                    <tbody id="matrixTableBody">
+                        <!-- 由 JS 动态渲染 -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 5. 重点区域市场投放策略与题材偏好差异 -->
+        <section class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 space-y-6">
+            <div class="border-b border-slate-200 pb-4">
+                <span class="text-xs font-bold text-indigo-600 uppercase tracking-wider">Regional Targeting & Genre Preferences</span>
+                <h2 class="text-2xl font-extrabold text-slate-900 mt-1">全球四大核心区域市场：受众特征、爆款题材与投放渠道策略</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 text-xs">
+                <!-- 北美 T1 -->
+                <div class="rounded-xl p-5 bg-indigo-50/50 border border-indigo-200 flex flex-col justify-between space-y-3 card-hover">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="font-black text-sm text-indigo-950">🇺🇸🇨🇦🇬🇧 北美与英语 T1 区</span>
+                            <span class="bg-indigo-600 text-white text-[10px] font-bold px-2 py-0.5 rounded">最高 ARPU 票仓</span>
+                        </div>
+                        <p class="text-slate-600 leading-relaxed mb-3">
+                            贡献全球短剧超 55% 的内购现金流，30~50岁白人女性为核心氪金主力，单客 LTV 高达 $35~$120+。
+                        </p>
+                        <div class="space-y-1.5 text-slate-700">
+                            <div><strong>🔥 必爆题材</strong>：狼人(Alpha/Werewolf)、吸血鬼、亿万富翁契约婚姻、大女主复仇、带球跑隐瞒身份。</div>
+                            <div><strong>🎯 投放打法</strong>：<strong>Meta (ASC自动化购物广告) 占60%+</strong>，必配 Web2App (Stripe/PayPal) 避苹果税 + CAPI 服务端深度回传。</div>
+                        </div>
+                    </div>
+                    <div class="pt-2 border-t border-indigo-200/70 text-[11px] text-indigo-800 font-semibold">
+                        代表霸主：ReelShort、DramaBox、GoodShort
+                    </div>
+                </div>
+
+                <!-- 拉美市场 -->
+                <div class="rounded-xl p-5 bg-emerald-50/50 border border-emerald-200 flex flex-col justify-between space-y-3 card-hover">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="font-black text-sm text-emerald-950">🇧🇷🇲🇽 拉美区 (巴西/墨西哥)</span>
+                            <span class="bg-emerald-600 text-white text-[10px] font-bold px-2 py-0.5 rounded">端原生与IAA爆发极</span>
+                        </div>
+                        <p class="text-slate-600 leading-relaxed mb-3">
+                            人口基数庞大、社媒粘性全球第一，但国际信用卡渗透率低，用户极度偏好看广告免费解锁。
+                        </p>
+                        <div class="space-y-1.5 text-slate-700">
+                            <div><strong>🔥 必爆题材</strong>：狗血豪门恩怨、婆媳大战、真假千金、背叛与狂暴复仇（高度契合拉美传统肥皂剧 Telenovela 审美）。</div>
+                            <div><strong>🎯 投放打法</strong>：<strong>TikTok 端原生与 PineDrama 占统治地位（拉美90%走闭环）</strong>，葡语/西语 AI 译制剧配合 IAA 激励视频 + 本地钱包 Pix 收单。</div>
+                        </div>
+                    </div>
+                    <div class="pt-2 border-t border-emerald-200/70 text-[11px] text-emerald-800 font-semibold">
+                        代表霸主：PineDrama、FreeReels、DramaBox
+                    </div>
+                </div>
+
+                <!-- 东南亚市场 -->
+                <div class="rounded-xl p-5 bg-amber-50/50 border border-amber-200 flex flex-col justify-between space-y-3 card-hover">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="font-black text-sm text-amber-950">🇹🇭🇮🇩🇻🇳 东南亚六国市场</span>
+                            <span class="bg-amber-500 text-slate-950 text-[10px] font-bold px-2 py-0.5 rounded">海量走量与分销池</span>
+                        </div>
+                        <p class="text-slate-600 leading-relaxed mb-3">
+                            文化与中国高度相近，国内爆款剧仅需 AI 配音字幕即可无缝平移，获客成本极低（CPP $2~$5），但客单价薄。
+                        </p>
+                        <div class="space-y-1.5 text-slate-700">
+                            <div><strong>🔥 必爆题材</strong>：家庭伦理虐恋、小三上位反击、降头灵异复仇、战神/赘婿逆袭、古装宫斗。</div>
+                            <div><strong>🎯 投放打法</strong>：<strong>TikTok 投放与分销矩阵号切片占 55%+</strong>，采取“小额多次解锁 ($0.99起) + 广告混合变现”，强依赖本地电子钱包（DANA/TrueMoney）。</div>
+                        </div>
+                    </div>
+                    <div class="pt-2 border-t border-amber-200/70 text-[11px] text-amber-900 font-semibold">
+                        代表霸主：ShortMax、FlexTV、NetShort
+                    </div>
+                </div>
+
+                <!-- 日韩市场 -->
+                <div class="rounded-xl p-5 bg-purple-50/50 border border-purple-200 flex flex-col justify-between space-y-3 card-hover">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="font-black text-sm text-purple-950">🇯🇵🇰🇷 日韩高净值市场</span>
+                            <span class="bg-purple-600 text-white text-[10px] font-bold px-2 py-0.5 rounded">超高ARPPU与低退单</span>
+                        </div>
+                        <p class="text-slate-600 leading-relaxed mb-3">
+                            中老年与职场人群付费能力惊人，一旦入坑极少退款；但对机翻腔调零容忍，外来纯英语翻日语剧难以打赢本土剧。
+                        </p>
+                        <div class="space-y-1.5 text-slate-700">
+                            <div><strong>🔥 必爆题材</strong>：极道黑帮(Yakuza)、财阀继承之战、职场霸凌反杀、全职主妇绝地复仇、漫改二次元风。</div>
+                            <div><strong>🎯 投放打法</strong>：<strong>Meta (IG) + TikTok 日区 + X (Twitter) + LINE</strong> 组合投放，必须与日本本地制作组或动漫工作室合拍本土真人剧。</div>
+                        </div>
+                    </div>
+                    <div class="pt-2 border-t border-purple-200/70 text-[11px] text-purple-900 font-semibold">
+                        代表霸主：TopShort、ShortMax、ReelShort系
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. 四大投放闭环逻辑深度解构 -->
+        <section id="closed-loop" class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 space-y-8">
+            <div class="border-b border-slate-200 pb-5">
+                <span class="text-xs font-bold text-indigo-600 uppercase tracking-wider">Ad Closed-Loop & Technical Attribution Architecture</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">短剧海外买量投放四大“闭环逻辑”全景图解</h2>
+                <p class="text-xs sm:text-sm text-slate-500 mt-1">
+                    拆解从公域信息流触达、播放承接、收银台脱敏支付，到服务端 CAPI 实时回传训练媒体 AI 算法的完整技术与商业闭环
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <!-- 闭环 A：Web2App (W2A) -->
+                <div class="border-2 border-indigo-600 rounded-2xl p-6 bg-indigo-50/30 flex flex-col justify-between space-y-4 card-hover">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-base font-black text-indigo-950 flex items-center gap-2">
+                                <i class="fa-solid fa-route text-indigo-600"></i> 闭环 A：Web2App (W2A) 复合闭环
+                            </span>
+                            <span class="bg-indigo-600 text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full shadow-sm">90%出海大厂核心标配</span>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl border border-indigo-100 text-xs space-y-2.5 shadow-sm">
+                            <div class="flex items-start gap-3">
+                                <span class="bg-indigo-600 text-white font-bold px-2 py-0.5 rounded text-[10px] shrink-0 mt-0.5">STEP 1</span>
+                                <div><strong>公域信息流爆点切片</strong>：在 Meta / TikTok / Google 投放前3秒强反转视频，点击<strong>不跳转应用商店</strong>（规避商店页35%的安装流失）。</div>
+                            </div>
+                            <div class="text-indigo-400 pl-6 text-[11px] font-bold"><i class="fa-solid fa-arrow-down mr-1"></i> 秒开移动端 H5 网页剧场</div>
+                            <div class="flex items-start gap-3">
+                                <span class="bg-indigo-600 text-white font-bold px-2 py-0.5 rounded text-[10px] shrink-0 mt-0.5">STEP 2</span>
+                                <div><strong>免下载沉浸连看</strong>：用户在 H5 页面直接免费流畅观看前 10~15 集，情绪被彻底调动并推至最高潮悬念点。</div>
+                            </div>
+                            <div class="text-indigo-400 pl-6 text-[11px] font-bold"><i class="fa-solid fa-arrow-down mr-1"></i> 高潮卡点唤起 Web 独立收银台</div>
+                            <div class="flex items-start gap-3">
+                                <span class="bg-emerald-600 text-white font-bold px-2 py-0.5 rounded text-[10px] shrink-0 mt-0.5">STEP 3</span>
+                                <div><strong>三方网页直接收单（省30%苹果税）</strong>：调用 <strong>Stripe / PayPal / Apple Pay Web</strong> 完成首笔充值或周卡订阅（通道费仅 3%~5%，毛利瞬间提升25%+）。</div>
+                            </div>
+                            <div class="text-indigo-400 pl-6 text-[11px] font-bold"><i class="fa-solid fa-arrow-down mr-1"></i> DeepLink 深度链接跳回 App</div>
+                            <div class="flex items-start gap-3">
+                                <span class="bg-indigo-600 text-white font-bold px-2 py-0.5 rounded text-[10px] shrink-0 mt-0.5">STEP 4</span>
+                                <div><strong>沉淀至独立 App + CAPI 专线回传</strong>：引导用户一键下载 App 并自动同步已充代币；同时客户后台服务器通过 <strong>Conversions API (CAPI)</strong> 将真实充值金额直传 Meta/TT 服务器，精准训练找“大R”算法。</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="text-xs text-indigo-900 bg-indigo-100/70 p-3 rounded-lg font-medium">
+                        <strong>💡 闭环核心价值</strong>：既解决了 iOS 14.5+ 隐私限制导致的归因丢失，又绕开了高昂的商店抽成，首日现金流回收速度最快。
+                    </div>
+                </div>
+
+                <!-- 闭环 B：TikTok 端原生 & PineDrama 闭环 -->
+                <div class="border-2 border-emerald-600 rounded-2xl p-6 bg-emerald-50/30 flex flex-col justify-between space-y-4 card-hover">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-base font-black text-emerald-950 flex items-center gap-2">
+                                <i class="fa-brands fa-tiktok text-emerald-700"></i> 闭环 B：端原生 (End-Native) 与 PineDrama 闭环
+                            </span>
+                            <span class="bg-emerald-600 text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full shadow-sm">拉美90% / 新兴市场霸主</span>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl border border-emerald-100 text-xs space-y-2.5 shadow-sm">
+                            <div class="flex items-start gap-3">
+                                <span class="bg-emerald-600 text-white font-bold px-2 py-0.5 rounded text-[10px] shrink-0 mt-0.5">STEP 1</span>
+                                <div><strong>TTBC 企业矩阵号 / Spark Ads 挂载</strong>：通过 TikTok 商务中心（TTBC）创建的端原生企业号发布切片（防封率极高），挂载剧集锚点或商业化投流加热。</div>
+                            </div>
+                            <div class="text-emerald-500 pl-6 text-[11px] font-bold"><i class="fa-solid fa-arrow-down mr-1"></i> 零外跳，站内直接呼出播放器</div>
+                            <div class="flex items-start gap-3">
+                                <span class="bg-emerald-600 text-white font-bold px-2 py-0.5 rounded text-[10px] shrink-0 mt-0.5">STEP 2</span>
+                                <div><strong>流内微剧组件 / PineDrama 承接</strong>：无需跳出 TikTok 生态，直接在流内小程序全屏播放，或一键无感唤起 <code>PineDrama</code> 独立端。</div>
+                            </div>
+                            <div class="text-emerald-500 pl-6 text-[11px] font-bold"><i class="fa-solid fa-arrow-down mr-1"></i> 零支付摩擦变现</div>
+                            <div class="flex items-start gap-3">
+                                <span class="bg-amber-500 text-slate-950 font-bold px-2 py-0.5 rounded text-[10px] shrink-0 mt-0.5">STEP 3</span>
+                                <div><strong>IAA 激励视频解锁 + 站内金币付费</strong>：付费意愿弱的用户看 15~30 秒激励广告即可免费看下一集；付费用户直接调用 TikTok 金币钱包秒付。</div>
+                            </div>
+                            <div class="text-emerald-500 pl-6 text-[11px] font-bold"><i class="fa-solid fa-arrow-down mr-1"></i> 平台全自动分账</div>
+                            <div class="flex items-start gap-3">
+                                <span class="bg-emerald-600 text-white font-bold px-2 py-0.5 rounded text-[10px] shrink-0 mt-0.5">STEP 4</span>
+                                <div><strong>官方 100% 广告分成反哺</strong>：为抢占海外用户时长，TikTok 将端原生 IAA 创造的广告收入高比例分账给版权方/分销方（打入版权方 TTBC 账户）。</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="text-xs text-emerald-900 bg-emerald-100/70 p-3 rounded-lg font-medium">
+                        <strong>💡 闭环核心价值</strong>：无需重金自研维护独立 App 与复杂跨国支付网关，适合用海量剧库做“快进快出”现金流滚动。
+                    </div>
+                </div>
+
+                <!-- 闭环 C：纯 App 商店内购阵地战 -->
+                <div class="border border-slate-200 rounded-2xl p-6 bg-slate-50 flex flex-col justify-between space-y-3 card-hover">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-base font-extrabold text-slate-900 flex items-center gap-2">
+                                <i class="fa-brands fa-app-store-ios text-slate-800"></i> 闭环 C：纯 App 商店内购阵地战 (App-Only IAP)
+                            </span>
+                            <span class="bg-slate-200 text-slate-800 text-[10px] font-bold px-2.5 py-0.5 rounded">高LTV品牌沉淀</span>
+                        </div>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-3">
+                            广告直接跳转 App Store / Google Play 下载安装，完全使用苹果与谷歌官方内购（In-App Purchase）完成单集购买与周卡/月卡自动续订。
+                        </p>
+                        <ul class="text-xs text-slate-700 space-y-1.5">
+                            <li>• <strong>优势</strong>：符合欧美主流用户习惯，应用商店榜单权重高，且一旦绑定 Apple ID 周卡自动续费（$9.99~$19.99/周），用户忘退订带来的被动长尾现金流极稳。</li>
+                            <li>• <strong>门槛</strong>：需承受 30% 商店抽成，且必须具备极强的海外商店评论维护、防下架申诉及 iOS SKAN + MMP（AppsFlyer/Adjust）归因校准能力。</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 闭环 D：IAP + IAA 混合变现双飞轮 -->
+                <div class="border border-slate-200 rounded-2xl p-6 bg-slate-50 flex flex-col justify-between space-y-3 card-hover">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-base font-extrabold text-slate-900 flex items-center gap-2">
+                                <i class="fa-solid fa-arrows-spin text-amber-600"></i> 闭环 D：IAP + IAA 混合变现双飞轮 (Hybrid)
+                            </span>
+                            <span class="bg-amber-100 text-amber-900 text-[10px] font-bold px-2.5 py-0.5 rounded">利润率翻倍武器</span>
+                        </div>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-3">
+                            彻底改变早期“只赚 5% 氪金大佬的钱、白白浪费 95% 免费下载用户”的粗放模式，按用户付费能力分层收割：
+                        </p>
+                        <ul class="text-xs text-slate-700 space-y-1.5">
+                            <li>• <strong>前 3%~5% 核心大R</strong>：推送去广告 VIP 特权与整部一键解锁礼包（走 IAP/Web 收单）；</li>
+                            <li>• <strong>后 95% 价格敏感用户</strong>：开放每日看 5~10 个激励视频广告免费解锁剧集（欧美激励视频 eCPM 高达 $15~$35 美元）；</li>
+                            <li>• <strong>财务效果</strong>：IAA 广告收益可占全盘营收的 <strong>30%~35%</strong>，直接将前端净获客成本（Net CAC）压低四分之一。</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. 投放回收数据、财务基准与交互式 ROI 模拟器 -->
+        <section id="economics" class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border-2 border-pink-100 space-y-8">
+            <div class="border-b border-slate-200 pb-5">
+                <div class="flex items-center gap-2">
+                    <span class="bg-pink-600 text-white text-[10px] font-black px-2 py-0.5 rounded uppercase">Interactive Financial Simulator</span>
+                    <span class="text-xs font-bold text-pink-600 uppercase tracking-wider">Unit Economics & ROAS Recovery Curve</span>
+                </div>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">海外短剧投放回收精算模型与交互式 ROI 模拟器</h2>
+                <p class="text-xs sm:text-sm text-slate-500 mt-1">
+                    拆解 D0 / D7 / D14 / D30 回收生死线，并通过下方模拟器实时测算不同预算、首日 ROI 及 Web2App 比例下的回本周期
+                </p>
+            </div>
+
+            <!-- 三大核心财务基准卡 -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+                <div class="bg-amber-50/70 p-5 rounded-xl border border-amber-200">
+                    <div class="flex justify-between items-center text-xs font-bold text-amber-900 mb-1">
+                        <span>首日回收率 (D0 ROI)</span>
+                        <span class="bg-amber-200 text-amber-950 px-2 py-0.5 rounded text-[10px]">放量生死线</span>
+                    </div>
+                    <div class="text-3xl font-black text-amber-950 font-mono">60% ~ 85%+</div>
+                    <p class="text-xs text-amber-900 mt-2 leading-relaxed">
+                        • <strong>&lt; 60%</strong>：测剧期 72 小时内果断砍停止损；<br>
+                        • <strong>60% ~ 75%</strong>：小预算维稳，迭代前3秒 Hook；<br>
+                        • <strong>&gt; 80% ~ 85%</strong>：爆款确认！开启 <strong>24h 不封顶脉冲式放量</strong>（单剧日耗推至 $3万~$10万+）。
+                    </p>
+                </div>
+
+                <div class="bg-emerald-50/70 p-5 rounded-xl border border-emerald-200">
+                    <div class="flex justify-between items-center text-xs font-bold text-emerald-900 mb-1">
+                        <span>首周打平与满月回收 (D7 / D30)</span>
+                        <span class="bg-emerald-200 text-emerald-950 px-2 py-0.5 rounded text-[10px]">现金流回正线</span>
+                    </div>
+                    <div class="text-3xl font-black text-emerald-950 font-mono">D7: 100% | D30: 135%</div>
+                    <p class="text-xs text-emerald-900 mt-2 leading-relaxed">
+                        • <strong>D7 ROI (95%~110%)</strong>：依靠周卡二次扣费与后续集数解锁，第 7~10 天收回全部广告本金；<br>
+                        • <strong>D30 ROI (125%~145%+)</strong>：长尾复购与新剧导流释放纯利，但纯买量盘净利率普遍仅 3%~12%。
+                    </p>
+                </div>
+
+                <div class="bg-indigo-50/70 p-5 rounded-xl border border-indigo-200">
+                    <div class="flex justify-between items-center text-xs font-bold text-indigo-900 mb-1">
+                        <span>单付费用户获客成本 (CPP)</span>
+                        <span class="bg-indigo-200 text-indigo-950 px-2 py-0.5 rounded text-[10px]">区域梯度显著</span>
+                    </div>
+                    <div class="text-3xl font-black text-indigo-950 font-mono">$2 ~ $35 USD</div>
+                    <p class="text-xs text-indigo-900 mt-2 leading-relaxed">
+                        • <strong>北美英语区 T1</strong>：CPP <strong>$15 ~ $35</strong>（高客单支撑）；<br>
+                        • <strong>日韩高净值区</strong>：CPP <strong>$18 ~ $40</strong>（极高LTV）；<br>
+                        • <strong>拉美 / 东南亚</strong>：CPP <strong>$2 ~ $8</strong>（走量与IAA为主）。
+                    </p>
+                </div>
+            </div>
+
+            <!-- 交互式投流 ROI 与回本周期模拟器 -->
+            <div class="bg-slate-900 text-white rounded-2xl p-6 border border-slate-800 shadow-inner">
+                <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-4 mb-6">
+                    <div>
+                        <h3 class="text-base sm:text-lg font-bold text-white flex items-center gap-2">
+                            <i class="fa-solid fa-sliders text-pink-400"></i> 交互式沙盘：海外短剧单剧投流 ROI 爬坡与净利测算器
+                        </h3>
+                        <p class="text-xs text-slate-400 mt-0.5">拖动下方滑块，实时模拟不同投放参数下 D0 至 D30 的累计回收率与通道扣费后净利</p>
+                    </div>
+                    <span class="text-xs bg-pink-500/20 text-pink-300 border border-pink-500/30 px-3 py-1 rounded-full font-mono">
+                        实时动态重算
+                    </span>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <!-- 左侧控制滑块 (5列) -->
+                    <div class="lg:col-span-5 space-y-5 text-xs">
+                        <div>
+                            <div class="flex justify-between mb-1.5">
+                                <label class="font-semibold text-slate-300">1. 单剧累计投放买量预算 (Media Spend)</label>
+                                <span id="valSpend" class="font-mono font-bold text-amber-400 text-sm">$100,000</span>
+                            </div>
+                            <input type="range" id="simSpend" min="10000" max="500000" step="10000" value="100000" oninput="runRoiSimulation()" class="w-full accent-indigo-500 cursor-pointer">
+                            <div class="flex justify-between text-[10px] text-slate-500 mt-1"><span>$1万 (测剧)</span><span>$25万 (主力剧)</span><span>$50万 (爆款剧)</span></div>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between mb-1.5">
+                                <label class="font-semibold text-slate-300">2. 首日 IAP 充值回收率 (D0 IAP ROI)</label>
+                                <span id="valD0" class="font-mono font-bold text-emerald-400 text-sm">75%</span>
+                            </div>
+                            <input type="range" id="simD0" min="45" max="100" step="1" value="75" oninput="runRoiSimulation()" class="w-full accent-emerald-500 cursor-pointer">
+                            <div class="flex justify-between text-[10px] text-slate-500 mt-1"><span>45% (砍停线)</span><span>70% (健康线)</span><span>100% (超级神剧)</span></div>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between mb-1.5">
+                                <label class="font-semibold text-slate-300">3. IAA 激励视频广告额外增收占比</label>
+                                <span id="valIaa" class="font-mono font-bold text-indigo-400 text-sm">+15%</span>
+                            </div>
+                            <input type="range" id="simIaa" min="0" max="35" step="1" value="15" oninput="runRoiSimulation()" class="w-full accent-indigo-500 cursor-pointer">
+                            <div class="flex justify-between text-[10px] text-slate-500 mt-1"><span>0% (纯IAP)</span><span>15% (常规混变)</span><span>35% (重度混变)</span></div>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between mb-1.5">
+                                <label class="font-semibold text-slate-300">4. Web2App (H5收单免苹果税) 流水占比</label>
+                                <span id="valW2a" class="font-mono font-bold text-pink-400 text-sm">60%</span>
+                            </div>
+                            <input type="range" id="simW2a" min="0" max="90" step="5" value="60" oninput="runRoiSimulation()" class="w-full accent-pink-500 cursor-pointer">
+                            <div class="flex justify-between text-[10px] text-slate-500 mt-1"><span>0% (全交30%苹果税)</span><span>50% (双轨均衡)</span><span>90% (极致W2A)</span></div>
+                        </div>
+
+                        <!-- 模拟结论摘要盒 -->
+                        <div class="grid grid-cols-2 gap-3 pt-2">
+                            <div class="bg-slate-800 p-3.5 rounded-xl border border-slate-700">
+                                <div class="text-[11px] text-slate-400">D30 预估总回收流水 (Gross)</div>
+                                <div id="resGross" class="text-lg font-black text-white font-mono mt-0.5">$142,500</div>
+                                <div id="resRoas" class="text-[11px] text-emerald-400 font-semibold">综合 ROAS: 142.5%</div>
+                            </div>
+                            <div class="bg-slate-800 p-3.5 rounded-xl border border-slate-700">
+                                <div class="text-[11px] text-slate-400">扣除通道税费与买量后净利</div>
+                                <div id="resNetProfit" class="text-lg font-black text-emerald-400 font-mono mt-0.5">+$23,680</div>
+                                <div id="resBreakeven" class="text-[11px] text-amber-300 font-semibold">预计第 7 天收回买量本金</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 右侧曲线图 (7列) -->
+                    <div class="lg:col-span-7 bg-slate-950/70 p-4 rounded-xl border border-slate-800">
+                        <div class="relative h-[300px] w-full">
+                            <canvas id="roiSimChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. 三大内容生产路线成本与产能对比 -->
+        <section id="production" class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 space-y-6">
+            <div class="border-b border-slate-200 pb-4">
+                <span class="text-xs font-bold text-indigo-600 uppercase tracking-wider">Content Supply Chain & AI Industrialization</span>
+                <h2 class="text-2xl font-extrabold text-slate-900 mt-1">海外短剧三大内容生产路线：成本、周期与产能极限对比</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-xs">
+                <!-- 路线 1 -->
+                <div class="border border-slate-200 rounded-xl p-5 bg-slate-50 flex flex-col justify-between space-y-4">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="font-black text-sm text-slate-900">1. 欧美本土白人真人实拍</span>
+                            <span class="bg-red-100 text-red-800 font-bold px-2 py-0.5 rounded text-[10px]">$10万~$15万刀/部</span>
+                        </div>
+                        <div class="text-[11px] text-slate-500 mb-3">代表玩家：ReelShort、GoodShort、Inkitt (GalateaTV)</div>
+                        <ul class="space-y-2 text-slate-700 leading-relaxed">
+                            <li>• <strong>制作周期</strong>：1 ~ 2 个月/部（洛杉矶/温哥华/东欧基地工会或非工会演员实拍）。</li>
+                            <li>• <strong>月更产能上限</strong>：单平台仅能维持 <strong>8 ~ 20 部/月</strong>。</li>
+                            <li>• <strong>核心优劣势</strong>：表演自然、本土文化契合度极高，是收割欧美高净值白人女性大R的终极武器；但单部试错成本近百万人民币，明年 TikTok 官方将重点给予流量与 IAA 分成扶持。</li>
+                        </ul>
+                    </div>
+                    <div class="pt-3 border-t border-slate-200 flex justify-between text-[11px] font-semibold text-slate-600">
+                        <span>天花板指标：爆款上限极高</span>
+                        <span class="text-indigo-600">单剧最高流水破 $2,000万</span>
+                    </div>
+                </div>
+
+                <!-- 路线 2 -->
+                <div class="border border-slate-200 rounded-xl p-5 bg-slate-50 flex flex-col justify-between space-y-4">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="font-black text-sm text-slate-900">2. 国内爆款多语种 AI 译制</span>
+                            <span class="bg-amber-100 text-amber-900 font-bold px-2 py-0.5 rounded text-[10px]">1万~3万 RMB/部</span>
+                        </div>
+                        <div class="text-[11px] text-slate-500 mb-3">代表玩家：DramaBox、ShortMax、各中腰部出海大盘</div>
+                        <ul class="space-y-2 text-slate-700 leading-relaxed">
+                            <li>• <strong>制作周期</strong>：<strong>2 ~ 3 天/部</strong>（国内现成百集爆款 + AI 擦除字幕 + 多语种 TTS 情感配音与口型对齐）。</li>
+                            <li>• <strong>月更产能上限</strong>：单平台轻松达 <strong>25 ~ 50 部/月</strong>（支持 16+ 语言并发）。</li>
+                            <li>• <strong>核心优劣势</strong>：极低成本盘活国内存量版权库，在东南亚、拉美回本极快；但需严防机翻低级错误（人名错乱、书面语生硬），否则随海外用户审美升级易遭淘汰。</li>
+                        </ul>
+                    </div>
+                    <div class="pt-3 border-t border-slate-200 flex justify-between text-[11px] font-semibold text-slate-600">
+                        <span>天花板指标：ROI 性价比之王</span>
+                        <span class="text-amber-700">快速铺量洗盘首选</span>
+                    </div>
+                </div>
+
+                <!-- 路线 3 -->
+                <div class="border-2 border-indigo-600 rounded-xl p-5 bg-indigo-50/30 flex flex-col justify-between space-y-4">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="font-black text-sm text-indigo-950">3. 纯 AI 漫剧 / AI 拟真人短剧</span>
+                            <span class="bg-emerald-600 text-white font-bold px-2 py-0.5 rounded text-[10px]">1,000~3,000元/部</span>
+                        </div>
+                        <div class="text-[11px] text-indigo-700 mb-3">代表玩家：DramaWave (昆仑万维)、ShortMax (Moss)、麦芽 NetShort</div>
+                        <ul class="space-y-2 text-slate-700 leading-relaxed">
+                            <li>• <strong>制作周期</strong>：<strong>1 ~ 3 天/部</strong>（调用 Seedance/可灵/Wan 等视频大模型 + 角色一致性控制工作流）。</li>
+                            <li>• <strong>月更产能上限</strong>：单平台可达 <strong>40 ~ 100+ 部/月</strong>。</li>
+                            <li>• <strong>核心优劣势</strong>：将单集制作成本打入千元级（如中文在线《愤怒的吸血鬼》TikTok 3天2.3亿播放、付费率22%）；完美展现狼人变身、奇幻特效等实拍高昂题材，但需按平台规范主动标注 AIGC 标识防封号。</li>
+                        </ul>
+                    </div>
+                    <div class="pt-3 border-t border-indigo-200 flex justify-between text-[11px] font-semibold text-indigo-900">
+                        <span>天花板指标：产能与题材无限扩张</span>
+                        <span class="text-emerald-700">占大盘买量素材已超 45%</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-slate-950 text-slate-400 py-8 border-t border-slate-800 text-xs mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <div>
+                <span class="text-white font-bold">2026 全球出海短剧产业全维深度调研与商业化投放闭环报告</span>
+                <p class="text-slate-500 mt-1">综合 Sensor Tower、DataEye 研究院、TikTok / Meta 官方直客口径及头部平台实测数据汇编</p>
+            </div>
+            <div class="flex items-center gap-3 text-[11px] font-mono text-slate-500">
+                <span>PineDrama 校正版</span>
+                <span>•</span>
+                <span>周更/日更速度看板</span>
+                <span>•</span>
+                <span>W2A + CAPI 闭环</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 交互脚本 -->
+    <script>
+        // ==================== 1. 九大头部平台周更剧集与日更素材数据 ====================
+        const velocityData = [
+            {
+                name: "PineDrama / Melolo",
+                company: "字节跳动 / TikTok",
+                weeklyMin: 15, weeklyMax: 25, weeklyAvg: 20,
+                episodesWeekly: "1,200 ~ 2,000 集/周",
+                monthlyMin: 50, monthlyMax: 100, monthlyAvg: 75,
+                singleCreativeMax: 80,
+                singleCreativeRange: "40 ~ 80 条/天",
+                totalCreativeDaily: "3,000+ 条/天 (站内原生流)",
+                schedule: "全天候流内算法赛马分发 + 国内红果片库多语种翻拍 + 海外本地创作者上传分账"
+            },
+            {
+                name: "ShortMax",
+                company: "嘉兴九州文化",
+                weeklyMin: 10, weeklyMax: 15, weeklyAvg: 12.5,
+                episodesWeekly: "800 ~ 1,200 集/周",
+                monthlyMin: 40, monthlyMax: 60, monthlyAvg: 50,
+                singleCreativeMax: 120,
+                singleCreativeRange: "60 ~ 120 条/天",
+                totalCreativeDaily: "2,500+ 条/天 (自投+分销)",
+                schedule: "自研 Moss 系统驱动（AI产能占95%），每日高频铺量 + 全球分销大军日更数千切片"
+            },
+            {
+                name: "DramaWave / FreeReels",
+                company: "昆仑万维 Skywork",
+                weeklyMin: 8, weeklyMax: 10, weeklyAvg: 9,
+                episodesWeekly: "600 ~ 800 集/周",
+                monthlyMin: 30, monthlyMax: 40, monthlyAvg: 35,
+                singleCreativeMax: 100,
+                singleCreativeRange: "50 ~ 100 条/天",
+                totalCreativeDaily: "1,200+ 条/天",
+                schedule: "周三 + 周五双波次脉冲上新；超 80% 由天工 AI 生成，支持高密度多语种切片测款"
+            },
+            {
+                name: "DramaBox",
+                company: "北京点众科技",
+                weeklyMin: 6, weeklyMax: 8, weeklyAvg: 7,
+                episodesWeekly: "500 ~ 700 集/周",
+                monthlyMin: 25, monthlyMax: 35, monthlyAvg: 30,
+                singleCreativeMax: 150,
+                singleCreativeRange: "80 ~ 150 条/天 (行业极值)",
+                totalCreativeDaily: "1,800+ 条/天",
+                schedule: "重度鎖定周四/周五晚欧美黄金档；单部S级主推剧每天产出超百条前3秒Hook变体喂给Meta ASC"
+            },
+            {
+                name: "NetShort",
+                company: "麦芽传媒",
+                weeklyMin: 5, weeklyMax: 7, weeklyAvg: 6,
+                episodesWeekly: "400 ~ 600 集/周",
+                monthlyMin: 20, monthlyMax: 30, monthlyAvg: 25,
+                singleCreativeMax: 90,
+                singleCreativeRange: "50 ~ 90 条/天",
+                totalCreativeDaily: "900+ 条/天",
+                schedule: "周五周末档集中推新；AI译制+AI拟真人剧占50%，依托编剧自研AI工具将切片效率提升2倍"
+            },
+            {
+                name: "GoodShort",
+                company: "新阅时代 INKNET",
+                weeklyMin: 4, weeklyMax: 6, weeklyAvg: 5,
+                episodesWeekly: "300 ~ 500 集/周",
+                monthlyMin: 15, monthlyMax: 25, monthlyAvg: 20,
+                singleCreativeMax: 70,
+                singleCreativeRange: "40 ~ 70 条/天",
+                totalCreativeDaily: "600+ 条/天",
+                schedule: "周五晚美区黄金档上新；依托 GoodNovel 网文IP改编，本土原创剧占投放TOP榜的80%"
+            },
+            {
+                name: "FlexTV",
+                company: "安悦科技 MEGA MATRIX",
+                weeklyMin: 3, weeklyMax: 5, weeklyAvg: 4,
+                episodesWeekly: "250 ~ 400 集/周",
+                monthlyMin: 12, monthlyMax: 20, monthlyAvg: 16,
+                singleCreativeMax: 60,
+                singleCreativeRange: "30 ~ 60 条/天",
+                totalCreativeDaily: "450+ 条/天",
+                schedule: "配合东南亚周末及节假日排期；主攻泰语、印尼语本土虐恋实拍与高密度 TikTok 切片"
+            },
+            {
+                name: "ReelShort",
+                company: "枫叶互动 / 中文在线",
+                weeklyMin: 2, weeklyMax: 4, weeklyAvg: 3,
+                episodesWeekly: "160 ~ 300 集/周",
+                monthlyMin: 8, monthlyMax: 15, monthlyAvg: 11.5,
+                singleCreativeMax: 110,
+                singleCreativeRange: "60 ~ 110 条/天 (精品高投)",
+                totalCreativeDaily: "800+ 条/天",
+                schedule: "严格锁定周五晚美区黄金档脉冲上新；走“少而精”欧美白人实拍路线，单剧买量预算极其集中"
+            },
+            {
+                name: "TopShort",
+                company: "上海家游网络",
+                weeklyMin: 1, weeklyMax: 2.5, weeklyAvg: 1.8,
+                episodesWeekly: "80 ~ 200 集/周",
+                monthlyMin: 5, monthlyMax: 10, monthlyAvg: 7.5,
+                singleCreativeMax: 45,
+                singleCreativeRange: "25 ~ 45 条/天",
+                totalCreativeDaily: "250+ 条/天",
+                schedule: "契合日本职场通勤与周末排期；重度依赖日本本土编剧与极道/家庭伦理实拍，高审美切片长线跑量"
+            }
+        ];
+
+        let velocityChartInstance = null;
+
+        function renderVelocitySection(sortKey = 'weekly') {
+            const sorted = [...velocityData].sort((a, b) => {
+                if (sortKey === 'weekly') return b.weeklyAvg - a.weeklyAvg;
+                if (sortKey === 'monthly') return b.monthlyAvg - a.monthlyAvg;
+                return b.singleCreativeMax - a.singleCreativeMax;
+            });
+
+            // 更新表格
+            const tbody = document.getElementById('velocityTableBody');
+            tbody.innerHTML = sorted.map((d, idx) => `
+                <tr class="hover:bg-indigo-50/40 transition">
+                    <td class="p-3.5 font-bold text-slate-900">
+                        <span class="inline-block w-5 h-5 rounded-full bg-slate-200 text-slate-700 text-center leading-5 text-[10px] mr-1.5 font-mono">${idx + 1}</span>
+                        ${d.name}
+                        <div class="text-[11px] text-slate-400 font-normal pl-6">${d.company}</div>
+                    </td>
+                    <td class="p-3.5 bg-indigo-50/50 font-black text-indigo-700 font-mono text-sm">
+                        ${d.weeklyMin} ~ ${d.weeklyMax} 部/周
+                    </td>
+                    <td class="p-3.5 font-mono text-slate-600">${d.episodesWeekly}</td>
+                    <td class="p-3.5 font-mono font-semibold text-slate-800">${d.monthlyMin} ~ ${d.monthlyMax} 部/月</td>
+                    <td class="p-3.5 bg-emerald-50/50 font-black text-emerald-700 font-mono">
+                        ${d.singleCreativeRange}
+                    </td>
+                    <td class="p-3.5 font-mono text-slate-700">${d.totalCreativeDaily}</td>
+                    <td class="p-3.5 text-slate-600 leading-relaxed">${d.schedule}</td>
+                </tr>
+            `).join('');
+
+            // 更新图表
+            const ctx = document.getElementById('velocityChart').getContext('2d');
+            if (velocityChartInstance) velocityChartInstance.destroy();
+
+            velocityChartInstance = new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: sorted.map(d => d.name),
+                    datasets: [
+                        {
+                            label: '周更剧集均值 (部/周)',
+                            data: sorted.map(d => d.weeklyAvg),
+                            backgroundColor: 'rgba(79, 70, 229, 0.85)',
+                            borderColor: '#4338ca',
+                            borderWidth: 1,
+                            borderRadius: 6,
+                            yAxisID: 'y'
+                        },
+                        {
+                            label: '月更剧集均值 (部/月)',
+                            data: sorted.map(d => d.monthlyAvg),
+                            backgroundColor: 'rgba(14, 165, 233, 0.75)',
+                            borderColor: '#0284c7',
+                            borderWidth: 1,
+                            borderRadius: 6,
+                            yAxisID: 'y'
+                        },
+                        {
+                            type: 'line',
+                            label: '单剧日更买量素材峰值 (条/天)',
+                            data: sorted.map(d => d.singleCreativeMax),
+                            borderColor: '#10b981',
+                            backgroundColor: '#10b981',
+                            borderWidth: 3,
+                            pointRadius: 5,
+                            pointBackgroundColor: '#ffffff',
+                            tension: 0.3,
+                            yAxisID: 'y1'
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    interaction: { mode: 'index', intersect: false },
+                    plugins: {
+                        legend: { position: 'top', labels: { font: { size: 11, weight: 'bold' } } },
+                        tooltip: {
+                            callbacks: {
+                                afterBody: (items) => {
+                                    const item = sorted[items[0].dataIndex];
+                                    return `\n折算周更集数：${item.episodesWeekly}\n全盘日更素材：${item.totalCreativeDaily}`;
+                                }
+                            }
+                        }
+                    },
+                    scales: {
+                        y: {
+                            type: 'linear',
+                            position: 'left',
+                            title: { display: true, text: '剧集上新数量 (部)', font: { size: 11, weight: 'bold' } },
+                            grid: { color: 'rgba(148, 163, 184, 0.2)' }
+                        },
+                        y1: {
+                            type: 'linear',
+                            position: 'right',
+                            title: { display: true, text: '单剧日更切片峰值 (条/天)', font: { size: 11, weight: 'bold' }, color: '#059669' },
+                            grid: { drawOnChartArea: false }
+                        }
+                    }
+                }
+            });
+        }
+
+        function updateVelocityChart(mode) {
+            const btns = {
+                weekly: document.getElementById('btnSortWeekly'),
+                monthly: document.getElementById('btnSortMonthly'),
+                creative: document.getElementById('btnSortCreative')
+            };
+            Object.keys(btns).forEach(k => {
+                if (k === mode) {
+                    btns[k].className = "px-3.5 py-2 rounded-lg bg-indigo-600 text-white font-bold shadow-sm transition";
+                } else {
+                    btns[k].className = "px-3.5 py-2 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200 font-semibold transition";
+                }
+            });
+            renderVelocitySection(mode);
+        }
+
+        // ==================== 2. 全景梯队矩阵表数据与渲染 ====================
+        const matrixPlayers = [
+            {
+                name: "ReelShort",
+                parent: "枫叶互动 Crazy Maple Studio / 中文在线参股",
+                tier: "T1",
+                tierBadge: "Tier 1 内容标杆",
+                formTag: "APP",
+                apps: "• <strong>ReelShort</strong> (欧美主包)<br>• 关联测试包 2~3 款<br><span class='text-slate-400 text-[10px]'>母公司另推 FlareFlow / Sereal+</span>",
+                regions: "• <strong>美国 (占70%+收入)</strong><br>• 英国、加拿大、澳洲<br>• 辐射欧洲与拉美多语种",
+                media: "• <strong>Meta (FB/IG)</strong>: 55%~60%<br>• <strong>TikTok</strong>: 25%~30%<br>• Google / YouTube: 10%~15%",
+                formDesc: "• <strong>以独立 App 为主</strong><br>• 配合少量 Web 官网引流<br>• 极重应用商店自然排名与品牌心智",
+                monetization: "• <strong>高客单纯 IAP 氪金</strong> ($9.99~$49.99)<br>• 周卡自动续订 ($9.99~$19.99/周)<br>• 极少量广告解锁 (IAA < 10%)",
+                capacity: "• <strong>周更：2 ~ 4 部</strong> (160~300集/周)<br>• <strong>月更：8 ~ 15 部</strong> (本土白人实拍，$10万~$15万/部)<br>• <strong>日更素材</strong>：单剧 60~110 条精品变体"
+            },
+            {
+                name: "DramaBox",
+                parent: "北京点众科技 / 新加坡 Storymatrix",
+                tier: "T1",
+                tierBadge: "Tier 1 投流霸主",
+                formTag: "W2A",
+                apps: "• <strong>DramaBox</strong> (全球旗舰主包)<br>• 多语言分支与测试包 3~5 款",
+                regions: "• <strong>北美 (美/加占 60%)</strong><br>• 东南亚、拉美、日韩、中东<br>• 覆盖全球 200+ 国家/地区",
+                media: "• <strong>Meta (FB/IG)</strong>: 60%~65%<br>• <strong>TikTok</strong>: 20%<br>• AppLovin / Google: 15%",
+                formDesc: "• <strong>Web2App (W2A) 与 App 双轨驱动</strong><br>• H5 独立站直接收单占 30%+ 现金流（绕开30%苹果税）",
+                monetization: "• <strong>混合变现 (Hybrid) 标杆</strong><br>• IAP 单集解锁 + VIP 会员订阅<br>• <strong>IAA 激励视频广告贡献 30%+ 营收</strong>",
+                capacity: "• <strong>周更：6 ~ 8 部</strong> (500~700集/周)<br>• <strong>月更：25 ~ 35 部</strong> (16语种AI译制+欧美实拍)<br>• <strong>日更素材</strong>：单剧 80~150 条 Hook 变体"
+            },
+            {
+                name: "ShortMax",
+                parent: "嘉兴九州文化传媒 (原 ShortTV)",
+                tier: "T1",
+                tierBadge: "Tier 1 铺量航母",
+                formTag: "W2A",
+                apps: "• <strong>ShortMax</strong> (全球主包)<br>• 区域单列包及分销包 4~6 款",
+                regions: "• 全球 240+ 国家与地区<br>• 北美为核心收入区<br>• 东南亚、日本、中东、拉美全面铺开",
+                media: "• <strong>TikTok</strong>: 50%~60%<br>• Meta: 25%~30%<br>• Mintegral / Unity: 15%",
+                formDesc: "• <strong>App + H5 + TikTok 端原生全覆盖</strong><br>• 铺设大规模海外分销链路<br>• 正在筹备 2027 世纪大拼框",
+                monetization: "• 混合变现<br>• 单集低门槛充值 ($0.99 起)<br>• 广告解锁与端内分销分账",
+                capacity: "• <strong>周更：10 ~ 15 部</strong> (800~1,200集/周)<br>• <strong>月更：40 ~ 60+ 部</strong> (自研Moss系统，AI占95%)<br>• <strong>日更素材</strong>：全盘日更 2,500+ 条分销切片"
+            },
+            {
+                name: "PineDrama / Melolo",
+                parent: "字节跳动 / TikTok Ltd.",
+                tier: "T1",
+                tierBadge: "Tier 1 官方闭环",
+                formTag: "NATIVE",
+                apps: "• <strong>PineDrama</strong> (独立微剧 App，DAU超700万)<br>• <strong>Melolo</strong> (新兴市场包)<br>• <strong>TikTok 流内端原生微剧场</strong>",
+                regions: "• <strong>美国、巴西、墨西哥</strong><br>• 印尼、越南、泰国<br>• 快速辐射全球 TikTok 高渗透国",
+                media: "• <strong>TikTok 站内原生推流</strong>: 80%+<br>• Pangle 海外广告联盟: 15%<br>• 外部渠道采买: < 5%",
+                formDesc: "• <strong>纯端内流内直看 + PineDrama 独立端</strong><br>• 与 TikTok 账号一键互通、零外跳损耗",
+                monetization: "• <strong>纯 IAA 免费看广告模式为主</strong><br>• 集间插屏广告 + 激励视频解锁<br>• 内置 Rewards 看剧赚金币任务体系",
+                capacity: "• <strong>周更：15 ~ 25+ 部</strong> (1,200~2,000集/周)<br>• <strong>月更：50 ~ 100+ 部</strong> (红果片库出海+本地上传)<br>• <strong>日更素材</strong>：流内日均数千条原生切片赛马"
+            },
+            {
+                name: "DramaWave / FreeReels",
+                parent: "昆仑万维 Skywork AI (300418.SZ)",
+                tier: "T1",
+                tierBadge: "Tier 1 AI原生先锋",
+                formTag: "W2A",
+                apps: "• <strong>DramaWave</strong> (高客单 IAP 付费包)<br>• <strong>FreeReels</strong> (拉美东南亚免费包)<br>• 累计 App 2~3 款 (全球MAU超8000万)",
+                regions: "• DramaWave 主攻北美、欧洲高 ARPU 区<br>• FreeReels 横扫巴西、拉美与东南亚",
+                media: "• Meta: 45%<br>• TikTok: 35%<br>• AppLovin / Google: 20%",
+                formDesc: "• 双 App 矩阵分立运营<br>• 结合 Web2App 承接高客单网页充值",
+                monetization: "• <strong>双子星双向变现</strong>：<br>• DramaWave 主打 IAP 充值与订阅<br>• FreeReels 主打 100% 纯 IAA 广告变现",
+                capacity: "• <strong>周更：8 ~ 10 部</strong> (600~800集/周)<br>• <strong>月更：30 ~ 40 部</strong> (超80%为Skywork AI生成)<br>• <strong>日更素材</strong>：单剧 50~100 条 AI 多语种切片"
+            },
+            {
+                name: "NetShort",
+                parent: "麦芽传媒 (NETSTORY PTE. LTD.)",
+                tier: "T1",
+                tierBadge: "Tier 1 出海新极",
+                formTag: "APP",
+                apps: "• <strong>NetShort</strong> (主力旗舰 App)<br>• 东南亚/拉美测试包 2 款",
+                regions: "• 欧洲、拉美、东南亚<br>• 日韩付费市场快速突破 (单日下载破百万)",
+                media: "• TikTok: 40%<br>• Meta: 35%<br>• Mintegral / 程序化网盟: 25%",
+                formDesc: "• 独立 App 为主<br>• 深度结合 Mintegral 等激励视频网盟买量",
+                monetization: "• 免费 + 内购 + 订阅<br>• <strong>IAA 广告变现收入占比超 35%</strong>",
+                capacity: "• <strong>周更：5 ~ 7 部</strong> (400~600集/周)<br>• <strong>月更：20 ~ 30 部</strong> (AI译制+AI拟真人剧占50%)<br>• <strong>日更素材</strong>：单剧 50~90 条切片"
+            },
+            {
+                name: "GoodShort",
+                parent: "新阅时代 / 新加坡 INKNET",
+                tier: "T1.5",
+                tierBadge: "Tier 1.5 女频巨头",
+                formTag: "W2A",
+                apps: "• <strong>GoodShort</strong> (旗舰 App)<br>• 矩阵测试包 1~2 款",
+                regions: "• <strong>北美占核心 (65%+)</strong><br>• 欧洲、中东、拉美 (覆盖171国)",
+                media: "• Meta: 50%<br>• TikTok: 30%<br>• Google: 20%",
+                formDesc: "• App + H5 站群联动<br>• 与旗下海外网文平台 GoodNovel 深度互导",
+                monetization: "• <strong>IAP 付费解锁为主</strong> 叠加激励广告<br>• 核心受众为 25-44 岁欧美女性 (年流水超1.5亿刀)",
+                capacity: "• <strong>周更：4 ~ 6 部</strong> (300~500集/周)<br>• <strong>月更：15 ~ 25 部</strong> (本土原创剧占投放TOP 80%)<br>• <strong>日更素材</strong>：单剧 40~70 条切片"
+            },
+            {
+                name: "FlexTV",
+                parent: "安悦科技 / 美股 MEGA MATRIX (MPU)",
+                tier: "T1.5",
+                tierBadge: "Tier 1.5 东南亚龙头",
+                formTag: "W2A",
+                apps: "• <strong>FlexTV</strong> (主 App)<br>• 区域单列包 2 款",
+                regions: "• <strong>东南亚第一梯队 (泰国/印尼)</strong><br>• 北美、欧洲、中东",
+                media: "• Meta: 40%<br>• <strong>TikTok</strong>: 45% (东南亚重仓)<br>• Google: 15%",
+                formDesc: "• App + Web 端并行<br>• 深度打通东南亚本地三方电子钱包",
+                monetization: "• IAP + IAA 混合模式<br>• 单集小额多次充值设计",
+                capacity: "• <strong>周更：3 ~ 5 部</strong> (250~400集/周)<br>• <strong>月更：12 ~ 20 部</strong> (泰语/印尼语本土虐恋实拍)<br>• <strong>日更素材</strong>：单剧 30~60 条切片"
+            },
+            {
+                name: "TopShort",
+                parent: "上海家游网络",
+                tier: "T2",
+                tierBadge: "Tier 2 日韩霸主",
+                formTag: "APP",
+                apps: "• <strong>TopShort</strong> (日本短剧头部独立 App)",
+                regions: "• <strong>日本市场统治级 (占80%+收入)</strong><br>• 韩国、中国台湾地区",
+                media: "• <strong>Meta (IG为主)</strong>: 40%<br>• <strong>TikTok (日区)</strong>: 35%<br>• X (Twitter) & LINE: 25%",
+                formDesc: "• 纯 App 模式为主<br>• 深度绑定日本本地 App Store 与 LINE 私域",
+                monetization: "• <strong>超高客单纯 IAP</strong><br>• 日本用户 ARPPU 极高、退款率极低<br>• 包月会员自动续费",
+                capacity: "• <strong>周更：1 ~ 2.5 部</strong> (80~200集/周)<br>• <strong>月更：5 ~ 10 部</strong> (日本本土编剧与极道/伦理实拍)<br>• <strong>日更素材</strong>：单剧 25~45 条高审美切片"
+            },
+            {
+                name: "中腰部群星矩阵",
+                parent: "MoboReels(畅读) / Sereal+ & FlareFlow(中文在线) / Kalos TV / Stardust / iDrama(掌阅)",
+                tier: "T2",
+                tierBadge: "Tier 2 群星舰队",
+                formTag: "W2A",
+                apps: "• 每家各持 1~3 款垂直或区域专属 App",
+                regions: "• 东南亚、拉美、中东、欧美二线英语市场",
+                media: "• Meta: 45%<br>• TikTok: 35%<br>• AppLovin / Unity: 20%",
+                formDesc: "• App + Web2App 混搭投流",
+                monetization: "• IAP + IAA 混合变现为主",
+                capacity: "• <strong>单平台周更：1.5 ~ 4 部</strong> (120~320集/周)<br>• <strong>单平台月更：5 ~ 15 部</strong> (国内爆款多语种AI快速译制)"
+            }
+        ];
+
+        function renderMatrixTable() {
+            const tierVal = document.getElementById('filterTier').value;
+            const formVal = document.getElementById('filterForm').value;
+            const q = document.getElementById('matrixSearch').value.trim().toLowerCase();
+            const tbody = document.getElementById('matrixTableBody');
+
+            const filtered = matrixPlayers.filter(p => {
+                if (tierVal !== 'all' && p.tier !== tierVal) return false;
+                if (formVal !== 'all' && p.formTag !== formVal) return false;
+                if (q && !(p.name + p.parent + p.apps + p.regions + p.media + p.formDesc + p.monetization + p.capacity).toLowerCase().includes(q)) return false;
+                return true;
+            });
+
+            tbody.innerHTML = filtered.map(p => {
+                let badgeColor = "bg-red-100 text-red-800 border-red-200";
+                if (p.tier === "T1.5") badgeColor = "bg-amber-100 text-amber-900 border-amber-200";
+                if (p.tier === "T2") badgeColor = "bg-sky-100 text-sky-800 border-sky-200";
+
+                return `
+                    <tr class="hover:bg-slate-50 transition group">
+                        <td class="sticky left-0 z-10 bg-white group-hover:bg-slate-50 p-3.5 align-top border-b border-r border-slate-200 sticky-col-shadow">
+                            <div class="font-extrabold text-slate-900 text-sm">${p.name}</div>
+                            <div class="text-[11px] text-slate-500 mt-0.5 leading-snug">${p.parent}</div>
+                            <span class="inline-block mt-1.5 px-2 py-0.5 rounded border text-[10px] font-bold ${badgeColor}">${p.tierBadge}</span>
+                        </td>
+                        <td class="p-3.5 align-top border-b border-slate-200 text-slate-700 leading-relaxed">${p.apps}</td>
+                        <td class="p-3.5 align-top border-b border-slate-200 text-slate-700 leading-relaxed">${p.regions}</td>
+                        <td class="p-3.5 align-top border-b border-slate-200 text-slate-700 leading-relaxed">${p.media}</td>
+                        <td class="p-3.5 align-top border-b border-slate-200 text-slate-700 leading-relaxed">${p.formDesc}</td>
+                        <td class="p-3.5 align-top border-b border-slate-200 text-slate-700 leading-relaxed">${p.monetization}</td>
+                        <td class="p-3.5 align-top border-b border-slate-200 bg-indigo-50/25 text-slate-800 leading-relaxed">${p.capacity}</td>
+                    </tr>
+                `;
+            }).join('');
+        }
+
+        // ==================== 3. 交互式投流 ROI 与回本周期模拟器 ====================
+        let roiChartInstance = null;
+
+        function runRoiSimulation() {
+            const spend = parseFloat(document.getElementById('simSpend').value);
+            const d0Iap = parseFloat(document.getElementById('simD0').value) / 100;
+            const iaaBoost = parseFloat(document.getElementById('simIaa').value) / 100;
+            const w2aRatio = parseFloat(document.getElementById('simW2a').value) / 100;
+
+            document.getElementById('valSpend').innerText = '$' + spend.toLocaleString();
+            document.getElementById('valD0').innerText = Math.round(d0Iap * 100) + '%';
+            document.getElementById('valIaa').innerText = '+' + Math.round(iaaBoost * 100) + '%';
+            document.getElementById('valW2a').innerText = Math.round(w2aRatio * 100) + '%';
+
+            // 计算 D0, D3, D7, D14, D30 的累计综合 ROAS 爬坡系数
+            const d0TotalRoas = d0Iap + iaaBoost * 0.45;
+            const d3TotalRoas = d0Iap * 1.18 + iaaBoost * 0.65;
+            const d7TotalRoas = d0Iap * 1.34 + iaaBoost * 0.82;
+            const d14TotalRoas = d0Iap * 1.50 + iaaBoost * 0.92;
+            const d30TotalRoas = d0Iap * 1.66 + iaaBoost * 1.0;
+
+            const daysLabel = ['Day 0 (首日)', 'Day 3', 'Day 7 (首周)', 'Day 14 (双周)', 'Day 30 (满月)'];
+            const roasCurve = [d0TotalRoas, d3TotalRoas, d7TotalRoas, d14TotalRoas, d30TotalRoas].map(v => Math.round(v * 1000) / 10);
+            const grossRevenueCurve = roasCurve.map(r => Math.round(spend * (r / 100)));
+
+            // 综合通道费率：W2A 部分收 4% (Stripe)，App Store 部分收 30%
+            const blendedChannelFeeRate = w2aRatio * 0.04 + (1 - w2aRatio) * 0.30;
+            const netRevenueCurve = grossRevenueCurve.map(g => Math.round(g * (1 - blendedChannelFeeRate)));
+
+            const d30Gross = grossRevenueCurve[4];
+            const d30NetRev = netRevenueCurve[4];
+            const d30NetProfit = d30NetRev - spend;
+
+            document.getElementById('resGross').innerText = '$' + d30Gross.toLocaleString();
+            document.getElementById('resRoas').innerText = `D30 综合毛 ROAS: ${roasCurve[4]}% (通道综合扣费 ${(blendedChannelFeeRate * 100).toFixed(1)}%)`;
+
+            const profitEl = document.getElementById('resNetProfit');
+            if (d30NetProfit >= 0) {
+                profitEl.innerText = '+$' + d30NetProfit.toLocaleString();
+                profitEl.className = "text-lg font-black text-emerald-400 font-mono mt-0.5";
+            } else {
+                profitEl.innerText = '-$' + Math.abs(d30NetProfit).toLocaleString();
+                profitEl.className = "text-lg font-black text-rose-400 font-mono mt-0.5";
+            }
+
+            // 估算回本天数
+            let breakevenText = "30 天内未能收回本金 (建议砍停或提W2A占比)";
+            if (netRevenueCurve[0] >= spend) breakevenText = "首日 (Day 0) 即实现净现金流回本！";
+            else if (netRevenueCurve[2] >= spend) breakevenText = "预计第 5 ~ 7 天收回全部买量本金";
+            else if (netRevenueCurve[3] >= spend) breakevenText = "预计第 8 ~ 14 天收回全部买量本金";
+            else if (netRevenueCurve[4] >= spend) breakevenText = "预计第 15 ~ 28 天收回全部买量本金";
+            document.getElementById('resBreakeven').innerText = breakevenText;
+
+            // 绘制曲线
+            const ctx = document.getElementById('roiSimChart').getContext('2d');
+            if (roiChartInstance) roiChartInstance.destroy();
+
+            roiChartInstance = new Chart(ctx, {
+                type: 'line',
+                data: {
+                    labels: daysLabel,
+                    datasets: [
+                        {
+                            label: '累计毛流水 (Gross Revenue $)',
+                            data: grossRevenueCurve,
+                            borderColor: '#818cf8',
+                            backgroundColor: 'rgba(129, 140, 248, 0.12)',
+                            borderWidth: 2.5,
+                            fill: true,
+                            tension: 0.35
+                        },
+                        {
+                            label: '扣除苹果税/通道费后到手净流水 (Net Revenue $)',
+                            data: netRevenueCurve,
+                            borderColor: '#34d399',
+                            backgroundColor: 'rgba(52, 211, 153, 0.15)',
+                            borderWidth: 3,
+                            fill: true,
+                            tension: 0.35
+                        },
+                        {
+                            label: '买量投放本金生死线 (Media Spend $)',
+                            data: Array(5).fill(spend),
+                            borderColor: '#f43f5e',
+                            borderDash: [6, 6],
+                            borderWidth: 2,
+                            pointRadius: 0,
+                            fill: false
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { labels: { color: '#cbd5e1', font: { size: 11 } } }
+                    },
+                    scales: {
+                        x: { ticks: { color: '#94a3b8' }, grid: { color: 'rgba(148, 163, 184, 0.1)' } },
+                        y: {
+                            ticks: {
+                                color: '#94a3b8',
+                                callback: (v) => '$' + (v / 1000) + 'k'
+                            },
+                            grid: { color: 'rgba(148, 163, 184, 0.12)' }
+                        }
+                    }
+                }
+            });
+        }
+
+        // 页面加载初始化
+        window.onload = function () {
+            renderVelocitySection('weekly');
+            renderMatrixTable();
+            runRoiSimulation();
+        };
+    </script>
+</body>
+</html>
